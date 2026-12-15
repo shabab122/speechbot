@@ -18,11 +18,9 @@ Use this hosted link for everyday listening. No terminal or `npm start` is neede
 4. [Technologies Used](#technologies-used)
 5. [Feature Overview](#feature-overview)
 6. [Language and Browser Support](#language-and-browser-support)
-7. [Your Scripts and Privacy](#your-scripts-and-privacy)
-8. [Testing and Verification](#testing-and-verification)
-9. [Troubleshooting](#troubleshooting)
-10. [Release and Hosting](#release-and-hosting)
-11. [References](#references)
+7. [Testing and Verification](#testing-and-verification)
+8. [Troubleshooting](#troubleshooting)
+9. [References](#references)
 
 ---
 
@@ -227,17 +225,6 @@ SpeechBot/
 
 ---
 
-## Your Scripts and Privacy
-
-- Scripts stay in this browser's local storage. They are **not synchronized** between devices, profiles or addresses.
-- Localhost and hosted drafts use separate storage. Export and import to move text between them.
-- Clearing site data removes the workspace.
-- If storage is blocked or full, SpeechBot shows **Session only**. Export important text to keep it.
-- Dictation audio may be processed by your browser provider.
-- SpeechBot has no speech-generation backend and no analytics.
-
----
-
 ## Testing and Verification
 
 ```bash
@@ -263,15 +250,6 @@ npm run build
 | Scripts missing after switching address or device | Storage is per browser, profile and address. Export from one place and import in the other. |
 | App shows **Session only** | Browser storage is blocked or full. Export important text with **Export .txt**. |
 | Cannot download audio | Audio download is unavailable. Use **Export .txt** to save your words. |
-
----
-
-## Release and Hosting
-
-- The live link points to the deployed **2.1** release.
-- Pushing to your own GitHub repository does not automatically redeploy the hosted Site.
-- The ZIP contains the complete source and static files.
-- See [CHANGELOG.md](CHANGELOG.md) for updates and [ORIGINAL-PROJECT.md](ORIGINAL-PROJECT.md) for the original reference.
 
 ---
 
